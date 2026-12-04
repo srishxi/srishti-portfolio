@@ -22,6 +22,9 @@ const CAROUSELS=[
   steps:[['Hook','“1-min fermented gut mocktail”, a quick win you can take in at a glance.'],['Recipe','Labelled ingredients, so it’s worth saving.'],['Payoff','The finished drink, with a line that turns a recipe into a daily habit.'],['Product reason','Why fermented, not just juiced.'],['CTA','“Save this recipe & tag us”, with the founder on the last slide, to drive saves and community content.']]}
 ];
 const PERSONAL_CAROUSELS=[
+ {slides:['assets/images/dash-lime-spec-ad.webp'],name:'DASH flavour series: Lime',acct:'Personal project',av:'S',sub:'Spec ad · not commissioned by DASH Water',caption:'DASH Lime sparkling water, a static spec ad from my DASH flavour series',
+  intro:'A spec ad I made for practice, not commissioned by or affiliated with DASH Water. It pairs with my DASH Cherry motion ad in the Videos tab.',
+  steps:[['Hero','The can sits centre stage with a water splash, so the product is the first thing you see.'],['Flavour cue','Whole limes on a lime-green background tell you the flavour before you read a word.'],['Series system','Same layout as the Cherry ad with the colours swapped, so each flavour feels part of one family.']]},
  {slides:['assets/images/personal-london-christmas-carousel-01.webp'],name:'Random whimsical things that bring me joy lately',acct:'Personal project',av:'S',sub:'Made by Srishti',caption:'random whimsical things that bring me joy lately 💫',
   intro:'A London lifestyle carousel I made for my own Instagram, from photos I took around the city at Christmas.',
   steps:[['Hook','A soft, relatable line in a desktop-style pop-up window, sitting over the photos so it reads first.'],['Story','Hyde Park Winter Wonderland and the Oxford Street lights, shot on my phone at night.'],['Design','A four-photo grid joined with binder rings and emoji stickers, so it feels like a personal scrapbook rather than an ad.']]},
@@ -90,7 +93,7 @@ const CONTENT={
     [VIDS.product,'Product promotion video','Cecii Health'],
     [VIDS.event,'Event promotion reel','Cecii Health · on camera'],
     [VIDS.thisorthat,'“This or that” trend reel','Cecii Health · education pillar'],
-    [VIDS.dash,'DASH Cherry spec ad','Personal project · not commissioned by DASH Water']],
+    [VIDS.dash,'DASH flavour series: Cherry','Personal spec ad · not commissioned by DASH Water']],
 
   credentials:[
     ['assets/images/cert-hubspot.jpg','HubSpot','Social Media Marketing','#892325'],
