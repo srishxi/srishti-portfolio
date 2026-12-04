@@ -644,7 +644,7 @@ html{overflow-x:clip}
 @media (max-width:760px){.wallet{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 @media (max-width:760px){.wallet .pass.prog .stamp{padding:4px 8px;font-size:10.5px;letter-spacing:.05em}.wallet .pass.prog .stamp small{font-size:8px}}
 /* editorial spread: off duty, on camera */
-.spread{margin:clamp(48px,7vw,96px) 0 0;display:grid;grid-template-columns:1.05fr repeat(2,minmax(0,.93fr));grid-template-rows:auto auto;gap:clamp(12px,1.6vw,20px);align-items:stretch}
+.spread{margin:0;display:grid;grid-template-columns:1.05fr repeat(2,minmax(0,.93fr));grid-template-rows:auto auto;gap:clamp(12px,1.6vw,20px);align-items:stretch}
 .spread>div{min-width:0;min-height:0;overflow:hidden;border-radius:var(--r)}
 .spread img{display:block;width:100%;height:100%;object-fit:cover;border-radius:var(--r);box-shadow:var(--sh)}
 .sp-lead{grid-row:1/3;grid-column:1}
