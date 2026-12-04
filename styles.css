@@ -663,17 +663,18 @@ html{overflow-x:clip}
 .gfloor::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.18),transparent 60%)}
 .gtrack{position:relative;z-index:1;display:flex;width:max-content;animation:gscroll 60s linear infinite}
 .gallery:hover .gtrack,.gallery:focus-within .gtrack{animation-play-state:paused}
-.gset{display:flex;align-items:center;gap:clamp(36px,5vw,72px);padding-right:clamp(36px,5vw,72px)}
+.gset{display:flex;align-items:center;gap:clamp(18px,3vw,44px);padding-right:clamp(18px,3vw,44px)}
 @keyframes gscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .gf{margin:0;display:flex;flex-direction:column;align-items:center}
-.gframe{padding:clamp(9px,1vw,14px);border-radius:3px;
-  background:linear-gradient(135deg,#7A5418 0%,#E7C875 18%,#B98B32 35%,#F3DC92 50%,#A8782A 66%,#E2C06A 82%,#6E4A14 100%);
-  box-shadow:0 22px 30px -14px rgba(40,20,5,.55),0 2px 0 rgba(255,255,255,.4) inset,0 0 0 1px #5C3D10;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.gmat{padding:3px;background:#3B2508;box-shadow:inset 0 0 0 2px #C9A24E}
-.gmat img{display:block;object-fit:cover;width:100%;height:100%}
-.gf-l .gmat{width:clamp(170px,18vw,250px);aspect-ratio:3/4}
-.gf-m .gmat{width:clamp(140px,14vw,200px);aspect-ratio:3/4}
-.gf-s .gmat{width:clamp(120px,12vw,170px);aspect-ratio:4/5}
+.gframe{position:relative;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.gframe .gfr{position:relative;z-index:1;display:block;width:100%;height:auto;pointer-events:none}
+.gframe .gph{position:absolute;z-index:0;object-fit:cover;background:#2a1a08}
+.fr-rect .gframe{aspect-ratio:400/500}.fr-rect .gph{left:18%;top:14.2%;width:64%;height:71.6%}
+.fr-crest .gframe{aspect-ratio:380/520}.fr-crest .gph{left:17.4%;top:25.9%;width:65.2%;height:61.6%}
+.fr-oval .gframe{aspect-ratio:380/500}.fr-oval .gph{left:21.1%;top:21.8%;width:57.8%;height:59.6%;border-radius:50%}
+.gf-l .gframe{width:clamp(200px,21vw,290px)}
+.gf-m .gframe{width:clamp(165px,16vw,230px)}
+.gf-s .gframe{width:clamp(140px,13vw,190px)}
 .gf:hover .gframe{transform:translateY(-6px) scale(1.03)}
 .gf figcaption{margin-top:14px;padding:3px 10px;background:#FFF9F2;border:1px solid #D8CFC3;font:500 11px var(--sans);letter-spacing:.06em;color:#250202;box-shadow:0 3px 6px -3px rgba(0,0,0,.25)}
 .placard{max-width:720px;margin:clamp(-40px,-4vw,-24px) auto 0;position:relative;z-index:2;background:#FFF9F2;border:1px solid #E5D9CC;border-radius:4px;padding:clamp(20px,3vw,32px);box-shadow:0 20px 40px -26px rgba(60,10,10,.45)}
