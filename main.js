@@ -21,6 +21,14 @@ const CAROUSELS=[
   intro:'A 5-slide recipe carousel for Cecii Health’s Instagram, designed by me in Canva.',
   steps:[['Hook','“1-min fermented gut mocktail”, a quick win you can take in at a glance.'],['Recipe','Labelled ingredients, so it’s worth saving.'],['Payoff','The finished drink, with a line that turns a recipe into a daily habit.'],['Product reason','Why fermented, not just juiced.'],['CTA','“Save this recipe & tag us”, with the founder on the last slide, to drive saves and community content.']]}
 ];
+const PERSONAL_CAROUSELS=[
+ {slides:['assets/images/personal-london-christmas-carousel-01.webp'],name:'Random whimsical things that bring me joy lately',acct:'Personal project',av:'S',sub:'Made by Srishti',caption:'random whimsical things that bring me joy lately 💫',
+  intro:'A London lifestyle carousel I made for my own Instagram, from photos I took around the city at Christmas.',
+  steps:[['Hook','A soft, relatable line in a desktop-style pop-up window, sitting over the photos so it reads first.'],['Story','Hyde Park Winter Wonderland and the Oxford Street lights, shot on my phone at night.'],['Design','A four-photo grid joined with binder rings and emoji stickers, so it feels like a personal scrapbook rather than an ad.']]},
+ {slides:['assets/images/personal-ragebait-carousel-01.webp'],name:'Gets ragebaited vs Ragebaiter',acct:'Personal project',av:'S',sub:'Made by Srishti',caption:'Gets ragebaited ➝ Ragebaiter',
+  intro:'A meme-format carousel I made for my own Instagram, putting a personal spin on the “gets ragebaited vs ragebaiter” trend.',
+  steps:[['Trend','Picked up a format people already recognise, so the joke lands in a second.'],['Design','Cut-out photos with white outlines on a hand-drawn stripe background, with handwritten type and a doodled arrow.'],['Tone','Playful and personal, the kind of post people tag their friends in.']]}
+];
 const WORKFLOW=[
  ['Building the mood',['Pinterest','Cosmos'],'M4 5h16v14H4z M4 15l5-5 4 4 3-3 4 4',
   ['Before I design anything, I spend time on Pinterest and Cosmos collecting references: colours, textures, layouts, anything that captures how a brand should feel.','It’s the part that looks most like scrolling, but it saves me hours later. By the time I open Canva, I already know what I’m making.']],
@@ -38,7 +46,7 @@ const WORKFLOW=[
 const OLIVOUR_DECK=['assets/images/olivour-case-study-page-01.webp','assets/images/olivour-case-study-page-02.webp','assets/images/olivour-case-study-page-03.webp','assets/images/olivour-case-study-page-04.webp','assets/images/olivour-case-study-page-05.webp','assets/images/olivour-case-study-page-06.webp','assets/images/olivour-case-study-page-07.webp','assets/images/olivour-case-study-page-08.webp','assets/images/olivour-case-study-page-09.webp','assets/images/olivour-case-study-page-10.webp','assets/images/olivour-case-study-page-11.webp','assets/images/olivour-case-study-page-12.webp'];
 const OLIV={feed:[['assets/images/olivour-feed-01.webp','Feed post · The table is a stage.'],['assets/images/olivour-feed-02.webp','Feed post · Shaped by hand.'],['assets/images/olivour-feed-03.webp','Feed post · Dressed for the table.'],['assets/images/olivour-feed-04.webp','Feed post · Poured with care.'],['assets/images/olivour-feed-05.webp','Feed ad · Dressed for the table.']],
  carousel:['assets/images/olivour-carousel-01.webp','assets/images/olivour-carousel-02.webp','assets/images/olivour-carousel-03.webp','assets/images/olivour-carousel-04.webp','assets/images/olivour-carousel-05.webp'],story:'assets/images/olivour-story.webp'};
-const VIDS={event:'assets/videos/event-promotion.mp4',thisorthat:'assets/videos/this-or-that.mp4',product:'assets/videos/product-promotion.mp4',trend:'assets/videos/trend-reel.mp4'};
+const VIDS={dash:'assets/videos/dash-cherry-spec-ad.mp4',event:'assets/videos/event-promotion.mp4',thisorthat:'assets/videos/this-or-that.mp4',product:'assets/videos/product-promotion.mp4',trend:'assets/videos/trend-reel.mp4'};
 const SHOOT={product:'assets/images/cecii-mocktail-product-shoot.webp',setup:'assets/images/cecii-event-setup.webp',pilates:'assets/images/cecii-pilates-event.webp'};
 const MINE={headshot:'assets/images/srishti-headshot.webp',aadnevik:'assets/images/poster-aadnevik.webp',unilever:'assets/images/poster-unilever.webp',editorial:'assets/images/srishti-editorial.webp',candid:'assets/images/srishti-candid.webp',workshop:'assets/images/cecii-workshop.webp'};
 
@@ -81,7 +89,8 @@ const CONTENT={
     [VIDS.trend,'Trend-based reel','Cecii Health'],
     [VIDS.product,'Product promotion video','Cecii Health'],
     [VIDS.event,'Event promotion reel','Cecii Health · on camera'],
-    [VIDS.thisorthat,'“This or that” trend reel','Cecii Health · education pillar']],
+    [VIDS.thisorthat,'“This or that” trend reel','Cecii Health · education pillar'],
+    [VIDS.dash,'DASH Cherry spec ad','Personal project · not commissioned by DASH Water']],
 
   credentials:[
     ['assets/images/cert-hubspot.jpg','HubSpot','Social Media Marketing','#892325'],
@@ -308,19 +317,20 @@ $('#compose').addEventListener('submit',e=>{e.preventDefault();const t=$('#msg')
     thread.insertBefore(r,typing);
     location.href='mailto:srishti.sagarconnect@gmail.com?subject='+encodeURIComponent('Hello from your portfolio')+'&body='+encodeURIComponent(t)},1300)});
 /* ---------- instagram carousels ---------- */
-$('#igList').innerHTML=CAROUSELS.map((c,k)=>`<div class="igrow ${k%2?'alt':''}">
+const igRow=(c,k)=>`<div class="igrow ${k%2?'alt':''}">
  <div class="card ig rv" data-ig="${k}">
-  <div class="hd"><span class="av"><b>C</b></span><span><strong>ceciihealth</strong><small>Designed by Srishti</small></span><span class="circ">•••</span></div>
+  <div class="hd"><span class="av"><b>${esc(c.av||'C')}</b></span><span><strong>${esc(c.acct||'ceciihealth')}</strong><small>${esc(c.sub||'Designed by Srishti')}</small></span><span class="circ">•••</span></div>
   <div class="stage2"><div class="slides" tabindex="0" aria-label="${esc(c.name)} slides, use arrow keys">${c.slides.map((u,i)=>`<img src="${u}" alt="${esc(c.name)}, slide ${i+1} of ${c.slides.length}" draggable="false">`).join('')}</div>
    <span class="cnt">1/${c.slides.length}</span><button class="nv2 pv2" aria-label="Previous slide">‹</button><button class="nv2 nx2" aria-label="Next slide">›</button><span class="burst">♥</span></div>
   <div class="acts2"><button class="lk" aria-label="Like">♡</button><button aria-label="Comment">💬</button><button aria-label="Share">➤</button><span class="dots2">${c.slides.map(()=>'<i></i>').join('')}</span><button class="sv" aria-label="Save">🔖</button></div>
-  <div class="cap"><b>ceciihealth</b> ${esc(c.caption)}</div>
+  <div class="cap"><b>${esc(c.acct||'ceciihealth')}</b> ${esc(c.caption)}</div>
  </div>
  <div class="card why rv d1"><div class="bar"><span class="back">‹ Notes</span><span class="circ">•••</span></div>
   <div class="body"><h3>Behind the carousel</h3><p><b>${esc(c.name)}.</b> ${esc(c.intro)}</p>
    <ol>${c.steps.map(([a,b])=>`<li><b>${esc(a)}:</b> ${esc(b)}</li>`).join('')}</ol>
-   <p class="fine" style="margin:0;text-align:left">Swipe, use the arrows, or double-tap a slide.</p></div></div>
-</div>`).join('');
+   <p class="fine" style="margin:0;text-align:left">${c.slides.length>1?'Swipe, use the arrows, or double-tap a slide.':'Double-tap the post to like it.'}</p></div></div>
+</div>`;
+$('#igList').innerHTML=CAROUSELS.map(igRow).join('')+'<div class="wh rv" style="padding:0"><h3>Personal projects</h3><span>Made for my own Instagram</span></div>'+PERSONAL_CAROUSELS.map((c,k)=>igRow(c,k+CAROUSELS.length)).join('');
 $$('[data-ig]').forEach(card=>{const sl=$('.slides',card),cnt=$('.cnt',card),dots=$$('.dots2 i',card),pv=$('.pv2',card),nx=$('.nx2',card),n=dots.length,like=$('.lk',card),burst=$('.burst',card);
  const cur=()=>Math.round(sl.scrollLeft/sl.clientWidth);
  const sync=()=>{const i=cur();cnt.textContent=`${i+1}/${n}`;dots.forEach((d,j)=>d.classList.toggle('on',j===i));pv.disabled=i===0;nx.disabled=i===n-1};
@@ -332,7 +342,7 @@ $$('[data-ig]').forEach(card=>{const sl=$('.slides',card),cnt=$('.cnt',card),dot
  const pop=()=>{setLike(true);burst.classList.remove('go');void burst.offsetWidth;burst.classList.add('go')};
  like.addEventListener('click',()=>setLike(!like.classList.contains('on')));
  sl.addEventListener('dblclick',pop);let lt=0;sl.addEventListener('touchend',()=>{const t=Date.now();if(t-lt<300)pop();lt=t});
- $('.sv',card).addEventListener('click',()=>say('Saved 🔖 that’s the whole point of a recipe carousel'))});
+ $('.sv',card).addEventListener('click',()=>say(+card.dataset.ig<CAROUSELS.length?'Saved 🔖 that’s the whole point of a recipe carousel':'Saved 🔖'))});
 $$('#igList .rv').forEach(el=>rio.observe(el));
 
 /* ---------- AI workflow ---------- */
