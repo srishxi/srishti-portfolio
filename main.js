@@ -49,7 +49,7 @@ const WORKFLOW=[
 const OLIVOUR_DECK=['assets/images/olivour-case-study-page-01.webp','assets/images/olivour-case-study-page-02.webp','assets/images/olivour-case-study-page-03.webp','assets/images/olivour-case-study-page-04.webp','assets/images/olivour-case-study-page-05.webp','assets/images/olivour-case-study-page-06.webp','assets/images/olivour-case-study-page-07.webp','assets/images/olivour-case-study-page-08.webp','assets/images/olivour-case-study-page-09.webp','assets/images/olivour-case-study-page-10.webp','assets/images/olivour-case-study-page-11.webp','assets/images/olivour-case-study-page-12.webp'];
 const OLIV={feed:[['assets/images/olivour-feed-01.webp','Feed post · The table is a stage.'],['assets/images/olivour-feed-02.webp','Feed post · Shaped by hand.'],['assets/images/olivour-feed-03.webp','Feed post · Dressed for the table.'],['assets/images/olivour-feed-04.webp','Feed post · Poured with care.'],['assets/images/olivour-feed-05.webp','Feed ad · Dressed for the table.']],
  carousel:['assets/images/olivour-carousel-01.webp','assets/images/olivour-carousel-02.webp','assets/images/olivour-carousel-03.webp','assets/images/olivour-carousel-04.webp','assets/images/olivour-carousel-05.webp'],story:'assets/images/olivour-story.webp'};
-const VIDS={dash:'assets/videos/dash-cherry-spec-ad.mp4',event:'assets/videos/event-promotion.mp4',thisorthat:'assets/videos/this-or-that.mp4',product:'assets/videos/product-promotion.mp4',trend:'assets/videos/trend-reel.mp4'};
+const VIDS={dash:'assets/videos/dash-cherry-spec-ad.mp4',event:'assets/videos/event-promotion.mp4',thisorthat:'assets/videos/this-or-that.mp4',product:'assets/videos/product-promotion.mp4',trend:'assets/videos/trend-reel.mp4',vaidya:'assets/videos/vaidya-subscribe-reel.mp4'};
 const SHOOT={product:'assets/images/cecii-mocktail-product-shoot.webp',setup:'assets/images/cecii-event-setup.webp',pilates:'assets/images/cecii-pilates-event.webp'};
 const MINE={headshot:'assets/images/srishti-headshot.webp',aadnevik:'assets/images/poster-aadnevik.webp',unilever:'assets/images/poster-unilever.webp',editorial:'assets/images/srishti-editorial.webp',candid:'assets/images/srishti-candid.webp',workshop:'assets/images/cecii-workshop.webp'};
 
@@ -93,6 +93,7 @@ const CONTENT={
     [VIDS.product,'Product promotion video','Cecii Health'],
     [VIDS.event,'Event promotion reel','Cecii Health · on camera'],
     [VIDS.thisorthat,'“This or that” trend reel','Cecii Health · education pillar'],
+    [VIDS.vaidya,'Subscriber conversion carousel, animated','@vaidya.nssagar · Ayurveda & lifestyle creator'],
     [VIDS.dash,'DASH flavour series: Cherry','Personal spec ad · not commissioned by DASH Water']],
 
   credentials:[
