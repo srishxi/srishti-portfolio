@@ -36,8 +36,8 @@ const PERSONAL_CAROUSELS=[
   steps:[['Trend','Picked up a format people already recognise, so the joke lands in a second.'],['Design','Cut-out photos with white outlines on a hand-drawn stripe background, with handwritten type and a doodled arrow.'],['Tone','Playful and personal, the kind of post people tag their friends in.']]}
 ];
 const WORKFLOW=[
- ['Building the mood',['Pinterest','Cosmos'],'M4 5h16v14H4z M4 15l5-5 4 4 3-3 4 4',
-  ['Before I design anything, I spend time on Pinterest and Cosmos collecting references: colours, textures, layouts, anything that captures how a brand should feel.','It’s the part that looks most like scrolling, but it saves me hours later. By the time I open Canva, I already know what I’m making.']],
+ ['Building the mood',['Pinterest','Cosmos','Coverjunkie'],'M4 5h16v14H4z M4 15l5-5 4 4 3-3 4 4',
+  ['Before I design anything, I spend time on Pinterest, Cosmos and Coverjunkie collecting references: colours, textures, layouts, magazine covers, anything that captures how a brand should feel.','It’s the part that looks most like scrolling, but it saves me hours later. By the time I open Canva, I already know what I’m making.']],
  ['Catching the moment',['X','Instagram','TikTok'],'M12 3v4 M12 17v4 M3 12h4 M17 12h4 M12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6',
   ['Most of my ideas start the same way: I’m scrolling X or Instagram and something makes me stop.','Then I go to TikTok to see if it’s actually moving: the sounds, the formats, the hooks people are copying. If it is, I’m already thinking about how the brand would say it.']],
  ['Checking the fit',['Claude','My notes app'],'M5 12l4 4 10-10',
