@@ -758,3 +758,7 @@ nav #spotBtn:hover svg{stroke:#FFF9F2}nav a.ic:hover svg{fill:#FFF9F2}
 /* footer */
 footer{background:#250202!important;padding:44px 16px!important;letter-spacing:.14em;text-transform:uppercase;font-size:11px!important}
 footer .sig{text-transform:none;letter-spacing:0;font-size:34px!important;margin-bottom:8px}
+.seg button[aria-selected=true]{background:none!important;box-shadow:none!important}
+.tool{background:#fff!important;border:1px solid var(--line)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important;border-radius:10px!important;transition:border-color .3s,box-shadow .3s,transform .3s}
+.tool:hover{border-color:var(--line2)!important;box-shadow:0 22px 44px -30px rgba(37,2,2,.45)!important}
+#ai{padding-top:clamp(56px,8vw,100px)!important}
