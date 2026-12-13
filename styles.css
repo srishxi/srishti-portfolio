@@ -766,3 +766,57 @@ footer .sig{text-transform:none;letter-spacing:0;font-size:34px!important;margin
 .dot{display:none!important}
 .widget .sel{background:#FFF9F2!important}.widget .sel:hover{background:#250202!important}
 .widget{transform:none!important;border-radius:10px!important}
+
+/* =====================================================================
+   EDITORIAL LAYOUT LAYER (Dec 2026, round 2)
+   Light, elegant serif display in capitals, left-aligned headings,
+   generous whitespace, tight square-image feed grids with a phone mockup.
+   ===================================================================== */
+:root{--disp:'Cormorant Garamond','Baskervville',Georgia,serif}
+body{background:#FBF6EF!important}
+nav{background:rgba(251,246,239,.94)!important}
+nav .brand{font:500 17px/1 var(--disp)!important;letter-spacing:.26em!important}
+nav .brand b{color:#F10222}
+section{padding:clamp(72px,10vw,140px) 0}
+
+/* headings: thin serif capitals, left aligned */
+.label,.ed-title{display:block!important;width:auto!important;max-width:100%;margin:0 0 clamp(26px,3.5vw,44px)!important;text-align:left!important;
+  font-family:var(--disp)!important;font-weight:300!important;font-size:clamp(36px,5.6vw,76px)!important;line-height:1!important;letter-spacing:-.02em!important;text-transform:uppercase;color:#250202!important}
+.label::before{display:none!important}
+#peek .label{color:#FFF9F2!important}
+#peek .wrap{text-align:left!important}
+.peeksub{text-align:left}
+.gal-head{text-align:left!important}
+.gal-head .label{margin-left:0!important}
+.seg{margin-left:0!important}
+.notes h2,.sc h2,.why h3,.aiw .side h3,.photos h3,.s h3,.sc h3,.wh h3,.wrow b,.pl-t,.nm{font-family:var(--disp)!important;font-weight:400!important}
+.wh h3{font-size:24px!important;letter-spacing:0!important;text-transform:uppercase}
+.wrow b{font-size:clamp(22px,2.3vw,30px)!important}
+.nm{font-weight:300!important;text-transform:uppercase;letter-spacing:-.01em!important}
+
+/* intro copy block (reference-style): heading, paragraph, quiet button */
+.ed-head{max-width:860px;margin-bottom:clamp(40px,6vw,72px)}
+.ed-intro{font:400 16.5px/1.65 var(--sans);color:#250202;margin:0 0 26px;max-width:760px}
+.ed-link{display:inline-block;background:#F3EAE0;color:#250202;text-decoration:none;font:500 15px var(--sans);padding:18px 34px;transition:background .3s}
+.ed-link:hover{background:#FFCAD0}
+.ed-link::after{content:" →";color:#F10222}
+
+/* feed wall: three 3x3 grids, phone mockup over the centre one */
+.fw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,32px);align-items:start}
+.fg{margin:0}
+.fg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.fg-grid img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:opacity .3s,transform .5s}
+.fg-grid:hover img{opacity:.75}.fg-grid img:hover{opacity:1;transform:scale(1.02)}
+.fg figcaption{margin-top:12px;font:600 10.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#892325}
+.fw-mid{position:relative}
+.fw-phone{position:absolute;left:50%;top:50%;width:40%;aspect-ratio:9/19;transform:translate(-50%,-54%);border:7px solid #fff;border-radius:26px;overflow:hidden;background:#250202;box-shadow:0 30px 60px -24px rgba(37,2,2,.55);z-index:2}
+.fw-phone i{position:absolute;top:6px;left:50%;transform:translateX(-50%);width:42%;height:12px;border-radius:0 0 9px 9px;background:#fff;z-index:2}
+.fw-phone video{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){.fw{grid-template-columns:1fr}.fw-l,.fw-r{display:none}.fw-phone{width:46%}}
+#feedwall{padding-top:clamp(110px,12vw,160px)}
+#feedwall .wrap,#feedwall .fw,#feedwall .fg,#feedwall .ed-head,#feedwall a{pointer-events:auto}
+
+/* quieter surfaces: no hover lift, softer borders */
+.card,.widx,.tool{border-color:rgba(37,2,2,.09)!important;border-radius:4px!important}
+.enter,.run,.sel,.x,.quick button{border-radius:0!important}
+.chip,.pill{border-radius:0!important}
