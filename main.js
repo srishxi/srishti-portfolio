@@ -103,7 +103,7 @@ const CONTENT={
     ['assets/images/cert-hubspot.jpg','HubSpot','Social Media Marketing','#892325'],
     ['assets/images/cert-cmi-level7.jpg','CMI Level 7','Strategic Management & Leadership','#250202'],
     ['assets/images/cert-inside-lvmh.jpg','Inside LVMH','Creation & Branding · Retail & Client Experience','#892325'],
-    ['assets/images/cert-course-rep.jpg','Course Representative','Coventry University London','#250202']],
+    ['assets/images/cert-course-rep.jpg','Course Representative','Coventry University London · 2025–26','#250202']],
 
   testimonials:[ /* e.g. ['Cecilia Wu','Founder, Cecii Health','Her quote here, word for word.'] */ ],
 
