@@ -100,7 +100,7 @@ const CONTENT={
     [VIDS.dash,'DASH flavour series: Cherry','Personal spec ad · not commissioned by DASH Water']],
 
   credentials:[
-    ['assets/images/cert-hubspot.jpg','HubSpot','Social Media Marketing','#892325'],
+    ['assets/images/cert-hubspot.jpg','HubSpot','Social Media Marketing · Valid to Oct 2028','#892325'],
     ['assets/images/cert-cmi-level7.jpg','CMI Level 7','Strategic Management & Leadership','#250202'],
     ['assets/images/cert-inside-lvmh.jpg','Inside LVMH','Creation & Branding · Retail & Client Experience','#892325'],
     ['assets/images/cert-course-rep.jpg','Course Representative','Coventry University London · 2025–26','#250202']],
